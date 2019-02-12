@@ -9,6 +9,7 @@ After=network.target remote-fs.target
 Type=forking
 User=kafka
 Group=kafka
+#####重要的是这里，自定义log目录，以及zookeeper目录。
 Environment=ZOO_LOG_DIR=/var/log/zookeeper/
 Environment=/opt/zookeeper/
 ExecStart=/opt/zookeeper-3.4.12/bin/zkServer.sh start /opt/zookeeper-3.4.12/conf/zoo.cfg
