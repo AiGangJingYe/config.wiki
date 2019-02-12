@@ -16,14 +16,14 @@ After=network.target remote-fs.target
 
 [Service]
 Type=forking
-User=zookeeper
-Group=zookeeper
-#####自定义log目录#####
+User=kafka
+Group=kafka
 Environment=ZOO_LOG_DIR=/var/log/zookeeper/
 ExecStart=/opt/zookeeper-3.4.12/bin/zkServer.sh start /opt/zookeeper-3.4.12/conf/zoo.cfg
 ExecStop=/opt/zookeeper-3.4.12/bin/zkServer.sh stop
 ExecReload=/opt/zookeeper-3.4.12/bin/zkServer.sh restart
 Restart=always
+PIDFile=/opt/zookeeper-3.4.12/data/zookeeper_server.pid
 
 [Install]
 WantedBy=multi-user.target
