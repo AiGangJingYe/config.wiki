@@ -1,7 +1,12 @@
+# 配置zookeeper.service
+
 `vi /etc/systemd/system/zookeeper.service`
+
 `systemctl daemon-reload`
+
 `systemctl start zookeeper.service`
 
+## zookeeper.service配置如下
 ```vi /etc/systemd/system/zookeeper.service
 [Unit]
 Description=Apache Zookeeper server 
